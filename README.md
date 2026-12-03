@@ -12,7 +12,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Cursei **Informática integrada ao ensino médio** no **Instituto Federal de Sergipe (IFS)**.
+Cursei **Informática** no **Instituto Federal de Sergipe (IFS)**.
 
 Este é meu espaço para reunir projetos, registrar aprendizados e colocar conhecimentos em prática.
 
@@ -20,7 +20,7 @@ Este é meu espaço para reunir projetos, registrar aprendizados e colocar conhe
 
 | Curso | Instituição |
 | :--- | :--- |
-| Informática integrada ao ensino médio | Instituto Federal de Sergipe — IFS |
+| Informática | Instituto Federal de Sergipe — IFS |
 
 ## 📂 Explore meu GitHub
 
