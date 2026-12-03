@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**davipoe/davipoe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou o Davi 👋
 
-Here are some ideas to get you started:
+**Davi Trindade Peosrchke**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Informática` · `IFS` · `@davipoe`
+
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Cursei **Informática integrada ao ensino médio** no **Instituto Federal de Sergipe (IFS)**.
+
+Este é meu espaço para reunir projetos, registrar aprendizados e colocar conhecimentos em prática.
+
+## 🎓 Formação
+
+| Curso | Instituição |
+| :--- | :--- |
+| Informática integrada ao ensino médio | Instituto Federal de Sergipe — IFS |
+
+## 📂 Explore meu GitHub
+
+Você pode acompanhar meus trabalhos e estudos na [aba de repositórios](https://github.com/davipoe?tab=repositories).
+
+---
+
+<div align="center">
+
+**Obrigado pela visita!**
+
+</div>
